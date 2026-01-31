@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Cilindro principal */
+.cilindro {
+    width: 200px;
+    height: 400px;
+    background: #ffcc99;
+    border-radius: 100px;
+    border: 5px solid #333;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Parte de la cara (mitad superior) */
+.cara {
+    width: 100%;
+    height: 50%;
+    background: #ffcc99;
+    position: relative;
+}
+
+/* Ojos */
+.ojo {
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    background: white;
+    border-radius: 50%;
+    border: 3px solid #333;
+    top: 80px;
+}
+
+.ojo-izquierdo {
+    left: 40px;
+}
+
+.ojo-derecho {
+    right: 40px;
+}
+
+.pupila {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: #1a1a1a;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Nariz */
+.nariz {
+    position: absolute;
+    width: 15px;
+    height: 20px;
+    background: #ff9966;
+    border-radius: 50%;
+    border: 2px solid #333;
+    top: 130px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Boca */
+.boca {
+    position: absolute;
+    width: 50px;
+    height: 25px;
+    border: 3px solid #333;
+    border-top: none;
+    border-radius: 0 0 50px 50px;
+    background: #ff6b6b;
+    top: 160px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Barba negra (mitad inferior) */
+.barba {
+    width: 100%;
+    height: 50%;
+    background: #000;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    clip-path: ellipse(100% 100% at 50% 100%);
+}
